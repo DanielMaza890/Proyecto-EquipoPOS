@@ -1,0 +1,21 @@
+{
+  "name": "gastrostock-pos-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST local para GastroStock POS",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/client": "^7.10.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "prisma": "^7.10.0"
+  }
+}
